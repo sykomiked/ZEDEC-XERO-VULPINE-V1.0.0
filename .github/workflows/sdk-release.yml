@@ -649,7 +649,7 @@ jobs:
         with:
           persist-credentials: false
       - run: mkdir -p release
-      - uses: anchore/sbom-action@v0.24.3
+      - uses: anchore/sbom-action@v0.24.4
         with:
           path: .
           format: spdx-json
